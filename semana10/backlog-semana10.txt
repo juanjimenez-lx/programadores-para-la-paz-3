@@ -1,0 +1,35 @@
+
+[ALTA PRIORIDAD]
+1. Como ciudadano, quiero reportar una falla en los servicios públicos (agua, luz, vías) con foto y descripción, para que quede una evidencia pública del problema.
+Reasoning: Es la funcionalidad principal del sistema; sin reportes, la veeduría no puede existir.
+
+2. Como coordinador de la veeduría, quiero ver un panel de control con todos los reportes comunitarios recibidos, para clasificarlos y priorizar los más urgentes.
+Reasoning: Permite la gestión interna y la organización del equipo antes de actuar ante las autoridades.
+
+[MEDIA PRIORIDAD]
+3. Como ciudadano afectado, quiero recibir una notificación automática cuando el estado de mi reporte cambie (ej. "En revisión" o "Solucionado"), para estar enterado de la gestión.
+Reasoning: Mantiene a la comunidad involucrada y genera confianza en el proceso de veeduría.
+
+4. Como miembro del equipo de veeduría, quiero descargar un reporte mensual en formato PDF con las incidencias no resueltas por la alcaldía, para presentarlo como queja formal ante entes de control.
+Reasoning: Es la herramienta legal y de presión política del proyecto, pero requiere que ya existan datos acumulados.
+
+[BAJA PRIORIDAD]
+5. Como vecino de la comunidad, quiero ver un mapa interactivo con los reportes activos en mi barrio, para saber qué problemas ya han sido informados por otros usuarios y no duplicar alertas.
+Reasoning: Es una funcionalidad visual excelente para la experiencia de usuario, pero no impide el funcionamiento base del sistema.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,46 @@
+DEFINICIÓN DE ITERACIÓN Y CRITERIOS DE ACEPTACIÓN - 
+
+1. ¿Qué 2 tareas del backlog harías primero?
+
+* Tarea 1: El formulario de reportes para el ciudadano (Historia de usuario #1: Permitir reportar fallas con foto y descripción).
+* Tarea 2: El panel de administración para el coordinador (Historia de usuario #2: Visualizar y clasificar los reportes comunitarios).
+
+2. ¿Por qué son las más importantes?
+
+Son las más importantes porque constituyen el Producto Mínimo Viable (MVP) de la solución de veeduría. Sin el formulario, la comunidad no puede registrar ninguna evidencia; y sin el panel, el equipo de veeduría no tiene forma de centralizar ni procesar los datos para actuar. Las demás funciones (notificaciones o mapas) son útiles, pero secundarias, ya que dependen completamente de que estas dos primeras bases existan y contengan datos reales.
+
+3. ¿Qué significa para ti que una tarea esté “terminada”?
+
+Para mí, significa que una funcionalidad no solo tiene el código escrito, sino que es completamente estable, segura y utilizable por cualquier persona de la comunidad sin provocar errores en el sistema.
+
+Definición de Terminado (Definition of Done - DoD):
+* Criterio 1: El código funciona correctamente en el entorno local y cumple al 100% con lo solicitado por el usuario.
+* Criterio 2: Fue probada de extremo a extremo por el equipo, simulando el comportamiento de un ciudadano real (cargando fotos y textos válidos).
+* Criterio 3: El código está limpio, documentado, y quedó registrado y subido (push) en el repositorio de GitHub.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

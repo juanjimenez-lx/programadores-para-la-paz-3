@@ -1,0 +1,24 @@
+
+DISEÑO DE AUTOMATIZACIÓN Y POLÍTICA DE PRIVACIDAD -
+
+
+[CONFIGURACIÓN DEL FLUJO AUTOMÁTICO]
+* Evento detonador: Un ciudadano registra con éxito un nuevo reporte de incidencia en el sistema.
+* Acción inmediata: El sistema realiza una petición automatizada (Webhook) hacia la API de Telegram.
+* Mensaje enviado al canal de veeduría: "Nuevo reporte recibido. Revisar sistema."
+
+
+[POLÍTICA DE PROTECCIÓN DE DATOS Y PRIVACIDAD]
+
+Para cumplir de manera estricta con las normativas de protección de datos personales y garantizar la seguridad de los veedores y denunciantes, se aplica un filtro de exclusión absoluto en el canal de Telegram.
+
+Información que bajo NINGUNA circunstancia debe enviarse en la notificación:
+1. Nombres completos de los ciudadanos.
+2. Números de documentos de identidad (Cédula, pasaporte, etc.).
+3. Direcciones exactas de residencias o datos geográficos ultra-precisos de personas.
+4. Números de teléfonos celulares o fijos.
+5. Claves, contraseñas o tokens de acceso al sistema.
+6. Cualquier otro dato sensible que pueda exponer la identidad del denunciante ante terceros en el chat de mensajería.
+
+Razón técnica/seguridad: Los canales de mensajería externa como Telegram pueden ser interceptados o visualizados por personas ajenas al equipo si se pierde el acceso a una cuenta. La notificación solo debe servir como un aviso de alerta para forzar al coordinador a ingresar de manera segura a la plataforma interna donde los datos están debidamente encriptados y protegidos.
+
