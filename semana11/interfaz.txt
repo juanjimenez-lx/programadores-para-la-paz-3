@@ -1,0 +1,10 @@
+DESCRIPCIÓN DE LA INTERFAZ BÁSICA - SEMANA 11
+
+
+La interfaz tendría una sección con un formulario para crear una nueva causa comunitaria, permitiendo ingresar campos esenciales como el título, la descripción detallada y la fecha de registro de la iniciativa.
+
+También tendría una vista de causas disponibles organizada en forma de lista o tarjetas públicas, diseñada especialmente para que cualquier usuario de la comunidad pueda navegar por ellas y leerlas fácilmente.
+
+Cada causa mostrada tendría integrado un botón para apoyar la causa junto a un contador de apoyos dinámico, el cual se actualizará en tiempo real mostrando visualmente cuántas personas se han sumado a la iniciativa.
+
+La interfaz debe ser clara, sencilla y no debe mostrar información privada de los usuarios para garantizar un entorno de navegación totalmente seguro y transparente.

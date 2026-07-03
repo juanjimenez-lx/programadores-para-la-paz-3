@@ -1,0 +1,8 @@
+EXPLICACIÓN DE AUTENTICACIÓN Y SEGURIDAD - SEMANA 11
+
+El login es el proceso informático que permite identificar y verificar la identidad de un usuario en una aplicación antes de otorgarle acceso a ciertas funciones. A través de este sistema, la plataforma sabe exactamente quién está ingresando y qué permisos tiene asignados en el proyecto.
+
+Por su parte, algunas rutas de la plataforma deben estar estrictamente protegidas porque contienen información privada, registros internos o acciones administrativas que no deberían estar disponibles para cualquier persona de internet. Mantenerlas cerradas evita accesos malintencionados que puedan alterar o borrar los datos comunitarios.
+
+Finalmente, bajo ninguna circunstancia se debe exponer públicamente información confidencial como contraseñas, documentos de identidad, números de teléfono, direcciones físicas, tokens de acceso o claves de API. Proteger estos datos sensibles de la comunidad garantiza la privacidad de los usuarios y la seguridad del sistema frente a posibles ataques o filtraciones.
+

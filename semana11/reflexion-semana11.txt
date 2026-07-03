@@ -1,0 +1,19 @@
+Una plataforma tecnológica de participación ciudadana 
+requiere una base de datos, autenticación y protección de 
+nformación porque la confianza colectiva es el motor de 
+cualquier iniciativa social. La base de datos es indispensable 
+para organizar, centralizar y dar permanencia a los
+reportes y causas comunitarias, evitando que las 
+solicitudes se pierdan en el desorden. Por su parte, 
+la autenticación de usuarios garantiza la legitimidad
+del proceso al verificar que quienes interactúan son 
+personas reales, previniendo el SPAM o la 
+manipulación de votos y contadores por perfiles 
+falsos. Finalmente, la protección absoluta de la 
+nformación es un pilar ético y de seguridad 
+formática no negociable. Al resguardar los datos 
+sensibles, se blinda la identidad de los ciudadanos 
+frente a posibles represalias o acoso, creando un 
+entorno digital transparente, democrático y seguro 
+donde la comunidad puede expresarse y auditar el 
+entorno público con total tranquilidad.

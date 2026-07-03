@@ -1,0 +1,28 @@
+MODELO DE DATOS BÁSICO - PLATAFORMA DE PARTICIPACIÓN COMUNITARIA
+
+Entidad: Reporte
+
+Campos principales:
+- id (Número único de identificación)
+- titulo (Texto corto que resume el problema)
+- descripcion (Texto detallado con la situación observada)
+- sector (Barrio o zona comunitaria afectada)
+- estado (Texto: "Recibido", "En revisión", "Solucionado")
+- fecha_creacion (Fecha y hora del registro)
+
+Propósito:
+Almacenar las incidencias, fallas de servicios públicos o denuncias legítimas que los ciudadanos registran de forma pública para visibilizar las problemáticas de su entorno.
+
+
+
+Entidad: Comentario_Veedor
+
+Campos principales:
+- id (Número único de identificación)
+- reporte_id (Vínculo numérico que conecta con el ID del Reporte)
+- nombre_veedor (Nombre del miembro del equipo que escribe)
+- mensaje_seguimiento (Texto con los avances de la gestión o peticiones)
+- fecha_comentario (Fecha y hora del mensaje)
+
+Propósito:
+Registrar de forma cronológica las acciones de control, el estado de los derechos de petición o las respuestas oficiales recibidas por parte de la alcaldía para cada reporte, permitiendo que la comunidad audite el avance del caso.

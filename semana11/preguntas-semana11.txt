@@ -1,0 +1,17 @@
+Pregunta 1
+¿Qué es una base de datos en una aplicación?
+respuesta= b
+
+Pregunta 2
+¿Qué significa CRUD en programación
+respuesta= a
+
+Pregunta 3
+¿Qué permite la autenticación de usuarios en una aplicación?
+respuesta= b
+
+
+Pregunta 4
+¿Por qué es importante proteger datos sensibles en una plataforma digital?
+respuesta= b
+
