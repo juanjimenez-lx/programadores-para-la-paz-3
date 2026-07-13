@@ -1,0 +1,24 @@
+Flujo del Sistema - Petición en 3 Clics
+
+1. El ciudadano ingresa a la plataforma y busca una causa o problema de su comunidad.
+2. El ciudadano da clic en "Crear Petición" y escribe el título y la descripción del problema.
+3. El sistema registra la petición en la base de datos con fecha y estado "activa".
+4. El ciudadano da clic en "Publicar" para que la petición sea visible para otros usuarios.
+5. Otros ciudadanos ingresan a la plataforma y ven la lista de peticiones activas.
+6. Otros ciudadanos dan clic en "Apoyar" para respaldar la petición (este es el tercer clic del proceso).
+7. El sistema cuenta automáticamente el número de apoyos recibidos.
+8. Cuando la petición alcanza un número mínimo de apoyos, el sistema cambia su estado a "lista para enviar".
+9. El sistema genera un documento PDF con la petición, la descripción y el número de apoyos.
+10. El documento PDF queda disponible para ser enviado a la entidad correspondiente (alcaldía, personería, etc.).
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,75 @@
+
+
+
+Modelo de Datos - Peticion en 3 Clics
+
+
+Registro 1
+id: 1
+titulo: Arreglo de via principal
+descripcion: La via de acceso al barrio Las Flores tiene huecos grandes
+fecha: 2026-06-01
+
+Registro 2
+id: 2
+titulo: Alumbrado publico en el parque
+descripcion: El parque central lleva 3 meses sin luz en las noches
+fecha: 2026-06-05
+
+Registro 3
+id: 3
+titulo: Recoleccion de basuras atrasada
+descripcion: Las basuras no se recogen hace dos semanas en el sector norte
+fecha: 2026-06-10
+
+Entidad: Apoyo
+
+Registro 1
+id: 1
+causa_id: 1
+nombre: Laura Martinez
+fecha: 2026-06-01
+
+Registro 2
+id: 2
+causa_id: 1
+nombre: Carlos Perez
+fecha: 2026-06-02
+
+Registro 3
+id: 3
+causa_id: 1
+nombre: Ana Gomez
+fecha: 2026-06-02
+
+Registro 4
+id: 4
+causa_id: 2
+nombre: Jorge Ramirez
+fecha: 2026-06-05
+
+Registro 5
+id: 5
+causa_id: 2
+nombre: Diana Castro
+fecha: 2026-06-06
+
+Registro 6
+id: 6
+causa_id: 3
+nombre: Pedro Salazar
+fecha: 2026-06-10
+
+Registro 7
+id: 7
+causa_id: 3
+nombre: Monica Torres
+fecha: 2026-06-11
+
+Registro 8
+id: 8
+causa_id: 3
+nombre: Luis Herrera
+fecha: 2026-06-11
+
+

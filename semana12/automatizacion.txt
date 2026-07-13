@@ -1,0 +1,22 @@
+
+Herramienta usada: n8n + Telegram
+
+Evento: Una nueva causa es registrada en la plataforma
+
+Mensaje enviado:
+"Nueva causa creada en la plataforma: [titulo de la causa]. Ya puedes revisarla y apoyarla."
+
+Informacion que no debe enviarse por seguridad:
+- Cedulas de ciudadania
+- Numeros de telefono
+- Direcciones exactas de vivienda
+- Correos electronicos personales
+- Comentarios sensibles o datos privados de los usuarios
+- Contrasenas o tokens de acceso a la plataforma
+
+Flujo de la automatizacion:
+1. El sistema detecta que se registro una causa nueva en la base de datos.
+2. n8n recibe ese evento mediante un webhook.
+3. n8n arma un mensaje corto con el titulo de la causa (sin datos personales).
+4. n8n envia el mensaje al canal o grupo de Telegram configurado.
+5. Los ciudadanos suscritos al canal reciben la notificacion y pueden entrar a apoyar la causa.

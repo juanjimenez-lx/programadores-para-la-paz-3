@@ -1,0 +1,15 @@
+Durante este curso de desarrollo web aprendi que la tecnologia puede 
+ser una herramienta muy util para fortalecer la participacion 
+ciudadana y la organizacion comunitaria. Antes pensaba que programar 
+era solo para crear paginas o aplicaciones sin mayor proposito social, 
+pero ahora entiendo que con esos mismos conocimientos se pueden crear
+plataformas que resuelvan problemas reales de una comunidad, como 
+reportar fallas en el barrio o apoyar causas comunes de forma facil y rapida.
+
+
+Tambien aprendi lo importante que es proteger la informacion de las
+personas al construir estas plataformas, evitando exponer datos 
+sensibles como cedulas, telefonos o direcciones. Ademas, comprendi que 
+con herramientas como bases de datos, formularios y automatizaciones, 
+cualquier comunidad puede tener un sistema propio para organizarse 
+mejor, sin depender de plataformas externas ni de conocimientos avanzados.
